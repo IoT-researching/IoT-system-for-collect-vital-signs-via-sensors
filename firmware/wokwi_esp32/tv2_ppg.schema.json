@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TV2 PPG Raw Data",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "device_id",
+    "boot_id",
+    "sequence",
+    "uptime_ms",
+    "fs",
+    "sample_count",
+    "red",
+    "ir"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0"
+    },
+    "device_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "boot_id": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}$"
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "uptime_ms": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "case": {
+      "type": "string"
+    },
+    "fs": {
+      "type": "integer",
+      "const": 100
+    },
+    "sample_count": {
+      "type": "integer",
+      "const": 400
+    },
+    "red": {
+      "type": "array",
+      "minItems": 400,
+      "maxItems": 400,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    },
+    "ir": {
+      "type": "array",
+      "minItems": 400,
+      "maxItems": 400,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      }
+    }
+  }
+}
