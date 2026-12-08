@@ -1,0 +1,10 @@
+{"schema_version":"1.0","device_id":"esp32_tv2","boot_id":"BAD001","sequence":1,"uptime_ms":0,"fs":100,"sample_count":400,"red":[100],"ir":[100]}
+{"schema_version":"2.0","device_id":"esp32_tv2","boot_id":"BAD002","sequence":1,"uptime_ms":0,"fs":100,"sample_count":2,"red":[100,101],"ir":[100,101]}
+{"schema_version":"1.0","device_id":"esp32_tv2","boot_id":"BAD003","uptime_ms":0,"fs":100,"sample_count":2,"red":[100,101],"ir":[100,101]}
+{"schema_version":"1.0","device_id":"esp32_tv2","boot_id":"BAD004","sequence":"one","uptime_ms":0,"fs":100,"sample_count":2,"red":[100,101],"ir":[100,101]}
+{"schema_version":"1.0","device_id":"esp32_tv2","boot_id":"BAD005","sequence":1,"uptime_ms":-5,"fs":100,"sample_count":2,"red":[100,101],"ir":[100,101]}
+{"schema_version":"1.0","device_id":"esp32_tv2","boot_id":"BAD006","sequence":1,"uptime_ms":0,"fs":0,"sample_count":2,"red":[100,101],"ir":[100,101]}
+{"schema_version":"1.0","device_id":"esp32_tv2","boot_id":"BAD007","sequence":1,"uptime_ms":0,"fs":100,"sample_count":2,"red":[-1,101],"ir":[100,101]}
+{"schema_version":"1.0","device_id":"esp32_tv2","boot_id":"BAD008","sequence":1,"uptime_ms":0,"fs":100,"sample_count":2,"red":[100,101],"ir":[100,101],"extra_field":123}
+{broken json
+[1, 2, 3]

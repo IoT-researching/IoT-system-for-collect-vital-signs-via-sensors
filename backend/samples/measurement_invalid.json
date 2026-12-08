@@ -1,0 +1,7 @@
+{
+  "device_id": "node_01",
+  "timestamp": "not-a-date",
+  "heart_rate_bpm": "fast",
+  "spo2_percent": 150,
+  "sequence": -1
+}

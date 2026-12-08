@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "tv2_to_tv3_raw_signal_v1.0.json",
+  "title": "TV2 to TV3 Raw Signal Payload v1.0 (AGREED)",
+  "description": "Agreed raw RED/IR signal payload sent from TV2 (ESP32/Wokwi) to TV3 (IoT/Backend).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "device_id",
+    "boot_id",
+    "sequence",
+    "uptime_ms",
+    "fs",
+    "sample_count",
+    "red",
+    "ir"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0",
+      "description": "Agreed payload schema version."
+    },
+    "device_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[A-Za-z0-9_-]+$",
+      "description": "Device identifier."
+    },
+    "boot_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "description": "Identifier for the current device boot/session."
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Message sequence number within the boot session."
+    },
+    "uptime_ms": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Device uptime in milliseconds."
+    },
+    "case": {
+      "type": ["string", "null"],
+      "maxLength": 128,
+      "description": "Optional test or simulation label."
+    },
+    "fs": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000,
+      "description": "Sampling frequency in Hz (current simulation: 100)."
+    },
+    "sample_count": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 5000,
+      "description": "Number of samples in each channel (current simulation: 400)."
+    },
+    "red": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5000,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Raw RED samples; length must equal sample_count."
+    },
+    "ir": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5000,
+      "items": {
+        "type": "integer",
+        "minimum": 0
+      },
+      "description": "Raw IR samples; length must equal sample_count."
+    }
+  }
+}

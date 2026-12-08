@@ -1,0 +1,9 @@
+{
+  "device_id": "node_01",
+  "timestamp": "2026-11-22T10:30:00Z",
+  "heart_rate_bpm": 78,
+  "spo2_percent": 98,
+  "signal_quality": 95,
+  "measurement_valid": true,
+  "sequence": 1
+}
